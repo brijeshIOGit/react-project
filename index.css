@@ -1,0 +1,75 @@
+@import "tailwindcss";
+/* .header{
+    display: flex;
+    justify-content: space-between;
+
+    align-items: center;
+    padding: 10px 20px;
+    font-family: 'Arial', sans-serif;
+    font-size: 18px;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border: 1px solid;
+  
+}
+.logo{
+    width: 70px;
+}
+.nav-items > ul { 
+    list-style: none;
+    display: flex;
+
+}
+.nav-items > ul > li {
+    padding: 10px;
+    margin: 0 15px;
+   
+    color: #333;
+    text-decoration: none;
+}
+.res-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.restaurant-card{
+ width: 200px;
+ background-color: #f0f0f0;
+ padding: 5px;
+ border-radius: 8px;
+ box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.res-logo{
+    max-width: 100%;
+}
+
+.search-container{
+    padding: 10px;
+}
+.shimmer-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+}
+.shimmer-card {
+    width: 200px;
+    padding: 5px;
+    height: 400px;
+    background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);  
+}
+.login{
+    padding: 20px;
+    cursor: pointer;
+}
+.user-card {
+    background-color: #f9f9f9;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+} */
