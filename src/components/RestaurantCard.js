@@ -11,7 +11,10 @@ const RestaurantCard = (props) => {
   const imageUrl = imageBaseUrl + imageId;
 
   return (
-    <div className="w-[250px] h-[300px] flex flex-col border-1 p-3 border-gray-300 rounded-lg hover:shadow-lg hover:scale-105 transition duration-300 ease-in-out">
+    <div
+      data-testid="resCard"
+      className="w-[250px] h-[300px] flex flex-col border-1 p-3 border-gray-300 rounded-lg hover:shadow-lg hover:scale-105 transition duration-300 ease-in-out"
+    >
       <img
         className="h-40 w-full object-cover rounded-lg mb-4"
         src={imageUrl}

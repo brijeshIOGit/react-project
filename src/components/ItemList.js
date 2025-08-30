@@ -12,6 +12,7 @@ const ItemList = ({ items }) => {
     <div>
       {items.map((item) => (
         <div
+          data-testid="menuItem"
           key={item.card.info.id}
           className="border-b border-gray-200 py-4 flex items-start justify-between gap-4"
         >

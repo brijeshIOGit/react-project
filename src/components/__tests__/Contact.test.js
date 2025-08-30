@@ -3,6 +3,9 @@ import Contact from '../Contact';
 import '@testing-library/jest-dom';
 
 describe('Contact Us Component Test Cases', () => {
+  beforeAll(() => {});
+
+  beforeEach(() => {});
   it('should load contact us component', () => {
     render(<Contact />);
     const heading = screen.getByRole('heading');

@@ -4,6 +4,7 @@
   "description": "this is react project by Brijesh",
   "scripts": {
     "test": "jest",
+    "watch-test": "jest --watch",
     "dev": "parcel index.html",
     "build": "parcel build index.html"
   },
